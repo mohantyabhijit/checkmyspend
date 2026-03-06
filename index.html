@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CheckMySpend — Understand Mutual Funds & Backtest Strategies</title>
+  <meta name="description" content="Analyze mutual fund performance, backtest investment strategies with historical data, and make smarter investment decisions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="nav-inner container">
+      <span class="logo">check<span class="accent">myspend</span></span>
+      <a href="#waitlist" class="btn btn-primary btn-sm">Get Early Access</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="glow"></div>
+    <div class="container hero-inner">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Early Access — Join the Waitlist
+      </div>
+      <h1>
+        Understand Mutual Funds.<br />
+        <span class="accent">Backtest Your Strategy.</span>
+      </h1>
+      <p class="hero-sub">
+        CheckMySpend helps you cut through the noise — explore 1,500+ mutual funds,
+        understand what you own, and test your investment strategy against real historical
+        data before committing a single rupee.
+      </p>
+      <div class="hero-actions">
+        <a href="#waitlist" class="btn btn-primary">Get Early Access</a>
+        <a href="#features" class="btn btn-outline">See How It Works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat">
+        <div class="stat-value">1,500+</div>
+        <div class="stat-label">Mutual Funds</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">20 yrs</div>
+        <div class="stat-label">Historical Data</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">100%</div>
+        <div class="stat-label">Data Driven</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">Free</div>
+        <div class="stat-label">Early Access</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Everything you need to invest smarter</h2>
+        <p>Built for Indian investors who want data, not guesswork.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">◎</div>
+          <h3>Fund Explorer</h3>
+          <p>Browse and compare 1,500+ SEBI-registered mutual funds. Filter by category, AMC, AUM, expense ratio, and more.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⟳</div>
+          <h3>Strategy Backtester</h3>
+          <p>Define your investment strategy — SIP, lump sum, or hybrid — and replay it against up to 20 years of historical NAV data.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">◈</div>
+          <h3>Risk Analyser</h3>
+          <p>Understand the volatility, drawdown, Sharpe ratio, and risk-adjusted returns of any fund or portfolio.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⊞</div>
+          <h3>Portfolio Builder</h3>
+          <p>Combine multiple funds into a portfolio and simulate how it would have performed historically against benchmarks.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">≋</div>
+          <h3>Fund Comparison</h3>
+          <p>Place any two funds side by side — performance, category, expense ratio, manager history, rolling returns.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">◷</div>
+          <h3>SIP Calculator</h3>
+          <p>Model SIP outcomes with inflation-adjusted projections and visualise wealth growth over time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>How it works</h2>
+        <p>Three steps to better decisions.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Explore funds</h3>
+          <p>Search across categories — equity, debt, hybrid, index, ELSS — and read plain-English explanations of each fund.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Build your strategy</h3>
+          <p>Define your investment amount, frequency, time horizon, and risk tolerance. We handle the math.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Backtest &amp; decide</h3>
+          <p>Run your strategy against historical data. See actual returns, compare scenarios, and invest with confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waitlist -->
+  <section id="waitlist" class="section waitlist-section">
+    <div class="container waitlist-inner">
+      <h2>Be the first to know when we launch</h2>
+      <p>We're building in public. Drop your email and get early access when we open up.</p>
+      <form class="waitlist-form" id="waitlistForm">
+        <input type="email" placeholder="you@example.com" required class="email-input" />
+        <button type="submit" class="btn btn-primary">Join Waitlist</button>
+      </form>
+      <p class="form-note">No spam. No marketing nonsense. Just a heads-up when we're ready.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> CheckMySpend. Built for Indian investors.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
